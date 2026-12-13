@@ -1,0 +1,24 @@
+[
+  {
+    "id": "NB-1001",
+    "name": "ayesha nadeem",
+    "phone": "03169502115",
+    "address": "Hosue # DD1 st# 6 jhanda chichi rwp",
+    "city": "Rawalpindi",
+    "payment": "cod",
+    "note": "",
+    "items": [
+      {
+        "id": "b2",
+        "title": "The Purple Qur'an",
+        "price": 1200,
+        "qty": 1
+      }
+    ],
+    "subtotal": 1200,
+    "delivery": 150,
+    "total": 1350,
+    "status": "New",
+    "createdAt": "2026-12-13T09:51:35.919Z"
+  }
+]

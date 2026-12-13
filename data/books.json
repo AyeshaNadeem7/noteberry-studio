@@ -1,0 +1,112 @@
+[
+  {
+    "id": "b1",
+    "title": "Baab-e-Dehar",
+    "author": "",
+    "category": "Urdu & Islamic",
+    "price": 950,
+    "stock": 2,
+    "desc": "The Urdu quote book behind our most-watched Reel. Your next favourite find.",
+    "color": "#7a1f4b",
+    "featured": true
+  },
+  {
+    "id": "b2",
+    "title": "The Purple Qur'an",
+    "author": "",
+    "category": "Urdu & Islamic",
+    "price": 1200,
+    "stock": 0,
+    "desc": "A beautifully presented read for reflection and calm.",
+    "color": "#5b3a8c",
+    "featured": true
+  },
+  {
+    "id": "b3",
+    "title": "Pearls of Wisdom",
+    "author": "",
+    "category": "Motivational",
+    "price": 800,
+    "stock": 1,
+    "desc": "Short, lesson-based passages to read a little each day.",
+    "color": "#2f6b4f",
+    "featured": true
+  },
+  {
+    "id": "b4",
+    "title": "Show Your Work!",
+    "author": "Austin Kleon",
+    "category": "Motivational",
+    "price": 1100,
+    "stock": 1,
+    "desc": "10 ways to share your creativity and get discovered.",
+    "color": "#d4572a",
+    "featured": false
+  },
+  {
+    "id": "b5",
+    "title": "Problem Solving 101",
+    "author": "Ken Watanabe",
+    "category": "Motivational",
+    "price": 900,
+    "stock": 1,
+    "desc": "A simple, clear guide to thinking through problems, written for students.",
+    "color": "#1f5f8b",
+    "featured": false
+  },
+  {
+    "id": "b6",
+    "title": "The Art of Reading Minds",
+    "author": "Henrik Fexeus",
+    "category": "Motivational",
+    "price": 1300,
+    "stock": 1,
+    "desc": "Understand people better through body language and communication.",
+    "color": "#26121c",
+    "featured": false
+  },
+  {
+    "id": "b7",
+    "title": "Midnight Letters (sample)",
+    "author": "",
+    "category": "Novels",
+    "price": 850,
+    "stock": 2,
+    "desc": "Sample novel entry. Replace it with your real titles from the admin panel.",
+    "color": "#a8325e",
+    "featured": false
+  },
+  {
+    "id": "b8",
+    "title": "The Quiet Hours (sample)",
+    "author": "",
+    "category": "Novels",
+    "price": 900,
+    "stock": 2,
+    "desc": "Sample novel entry. Replace it with your real titles from the admin panel.",
+    "color": "#3d7a73",
+    "featured": false
+  },
+  {
+    "id": "b9",
+    "title": "Berry Aesthetic Journal",
+    "author": "NoteBerry Club",
+    "category": "Journals & Diaries",
+    "price": 600,
+    "stock": 5,
+    "desc": "A soft-cover journal for notes, plans and little wins.",
+    "color": "#c2527a",
+    "featured": false
+  },
+  {
+    "id": "b10",
+    "title": "Daily Diary: Berry Edition",
+    "author": "NoteBerry Club",
+    "category": "Journals & Diaries",
+    "price": 550,
+    "stock": 5,
+    "desc": "Dated pages for a daily reading and reflection habit.",
+    "color": "#6b2d5c",
+    "featured": false
+  }
+]

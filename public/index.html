@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NoteBerryClub | A little corner for book lovers</title>
+<meta name="description" content="NoteBerryClub: novels, motivational books, Urdu and Islamic titles, journals and diaries. Delivered from Rawalpindi.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#">NoteBerry<span>Club</span></a>
+  <nav>
+    <a href="#shop">Shop</a><a href="#how">How to order</a><a href="#about">About</a>
+    <button id="cartBtn" class="cart-btn">Cart <b id="cartCount">0</b></button>
+  </nav>
+</header>
+
+<main id="store">
+  <section class="hero">
+    <div>
+      <h1>A little corner for book lovers.</h1>
+      <p>Novels, motivational reads, Urdu and Islamic titles, journals and diaries. Affordable, aesthetic and delivered from Rawalpindi.</p>
+      <a class="btn" href="#shop">Browse books</a>
+    </div>
+    <div class="stack" id="heroStack" aria-hidden="true"></div>
+  </section>
+
+  <section id="shop" class="wrap">
+    <h2>Shop</h2>
+    <div class="tools">
+      <input id="search" type="search" placeholder="Search by title or author" aria-label="Search books">
+      <div id="chips" class="chips"></div>
+    </div>
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <section id="how" class="band">
+    <div class="wrap">
+      <h2>How to order</h2>
+      <ol class="steps">
+        <li><b>Pick your books</b>Add them to your cart. Stock is small, so popular titles go fast.</li>
+        <li><b>Check out</b>Enter your name, phone and address. Choose cash on delivery, bank or SadaPay transfer, or pickup.</li>
+        <li><b>We confirm by message</b>We contact you on the phone number you give, then pack and send your order.</li>
+      </ol>
+      <p class="small">Free delivery on orders of Rs 2,000 or more, otherwise Rs 150. You can also order by DM on <a href="https://www.instagram.com/noteberryclub/" target="_blank" rel="noopener">Instagram</a>.</p>
+    </div>
+  </section>
+
+  <section id="about" class="wrap about">
+    <h2>About NoteBerryClub</h2>
+    <p>NoteBerryClub is a student-run book business for young readers in Pakistan. We started on Instagram, where a single quote Reel reached over 33,000 views, and we now sell novels, self-development books, Urdu and Islamic titles, journals and diaries.</p>
+    <p><b>Find us:</b> Shamsabad Metro Station, Rawalpindi, Pakistan.</p>
+  </section>
+</main>
+
+<main id="admin" class="wrap" hidden></main>
+
+<footer>
+  <div><b>NoteBerryClub</b> · Shamsabad Metro Station, Rawalpindi</div>
+  <div class="links">
+    <a href="https://www.instagram.com/noteberryclub/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.tiktok.com/@noteberryclub" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.facebook.com/share/18isYmzS11/" target="_blank" rel="noopener">Facebook</a>
+    <a href="#admin">Admin</a>
+  </div>
+</footer>
+
+<aside id="drawer" class="drawer" aria-label="Shopping cart" hidden>
+  <div class="drawer-head"><h3>Your cart</h3><button id="closeCart" class="x" aria-label="Close cart">×</button></div>
+  <div id="cartItems"></div>
+  <div id="cartFoot"></div>
+</aside>
+<div id="scrim" class="scrim" hidden></div>
+
+<dialog id="checkout">
+  <form id="checkoutForm">
+    <h3>Checkout</h3>
+    <label>Full name<input name="name" required maxlength="80" autocomplete="name"></label>
+    <label>Phone (WhatsApp if possible)<input name="phone" type="tel" required maxlength="30" autocomplete="tel"></label>
+    <label>City<input name="city" maxlength="60" value="Rawalpindi" autocomplete="address-level2"></label>
+    <label id="addrLabel">Delivery address<textarea name="address" rows="2" maxlength="250" autocomplete="street-address"></textarea></label>
+    <fieldset>
+      <legend>Payment</legend>
+      <label class="radio"><input type="radio" name="payment" value="cod" checked> Cash on delivery</label>
+      <label class="radio"><input type="radio" name="payment" value="transfer"> Bank / SadaPay transfer (we send details by message)</label>
+      <label class="radio"><input type="radio" name="payment" value="pickup"> Pickup at Shamsabad Metro Station (free)</label>
+    </fieldset>
+    <label>Note (optional)<input name="note" maxlength="300"></label>
+    <p id="coSummary" class="small"></p>
+    <p id="coError" class="error" role="alert"></p>
+    <div class="row"><button type="button" class="ghost" id="coCancel">Back</button><button class="btn" id="coSubmit">Place order</button></div>
+  </form>
+</dialog>
+
+<dialog id="done"><div id="doneBody"></div><button class="btn" id="doneClose">Keep browsing</button></dialog>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "noteberryclub",
+  "version": "1.0.0",
+  "description": "NoteBerryClub - simple full-stack book store",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.19.2" }
+}
